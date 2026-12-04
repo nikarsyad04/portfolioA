@@ -38,6 +38,23 @@
           <li><strong>Live Product Demonstrations:</strong> Co-hosted live sales streams to showcase PC performance, benchmark hardware in real time, and answer technical queries for dynamic audiences.</li>
           <li><strong>Client Engagement &amp; Operations:</strong> Streamlined client communication across WhatsApp, email, and social media while managing quotations, invoices, and project files.</li>
         </ul>
+
+        <div class="exp-gallery" aria-label="Pixel Craft work photos">
+          <figure class="exp-photo-card" data-lightbox="assets/img/pixel1.jpg" data-caption="Pixel Craft — Live PC Gaming Fullset &amp; Hardware Product Demonstration">
+            <img src="assets/img/pixel1.jpg" alt="Nik Arsyad showcasing PC gaming hardware and peripherals at Pixel Craft" />
+            <figcaption class="exp-photo-caption">
+              <span>Live Hardware &amp; Fullset Demo</span>
+              <span>pixel1</span>
+            </figcaption>
+          </figure>
+          <figure class="exp-photo-card" data-lightbox="assets/img/pixel2.jpg" data-caption="Pixel Craft — Precision Custom PC Assembly &amp; Clean Rear Cable Management">
+            <img src="assets/img/pixel2.jpg" alt="Clean rear cable management on a custom PC build at Pixel Craft" style="object-position:center center;" />
+            <figcaption class="exp-photo-caption">
+              <span>Custom PC Cable Management</span>
+              <span>pixel2</span>
+            </figcaption>
+          </figure>
+        </div>
       </article>
 
       <!-- NetbyteSEC -->
@@ -76,6 +93,23 @@
             </ul>
           </div>
         </div>
+
+        <div class="exp-gallery" aria-label="NetbyteSEC internship photos">
+          <figure class="exp-photo-card" data-lightbox="assets/img/intern1.jpg" data-caption="NetbyteSEC Sdn. Bhd. — SQL Injection Vulnerability Training &amp; Team Session">
+            <img src="assets/img/intern1.jpg" alt="Cybersecurity SQL Injection training session at NetbyteSEC Sdn. Bhd." />
+            <figcaption class="exp-photo-caption">
+              <span>SQL Injection Lab &amp; Briefing</span>
+              <span>intern1</span>
+            </figcaption>
+          </figure>
+          <figure class="exp-photo-card" data-lightbox="assets/img/intern2.jpg" data-caption="NetbyteSEC Sdn. Bhd. — Presenting 'What is HTTP?' Technical Sharing Session">
+            <img src="assets/img/intern2.jpg" alt="Nik Arsyad presenting What is HTTP at NetbyteSEC Sdn. Bhd." />
+            <figcaption class="exp-photo-caption">
+              <span>Technical Sharing: HTTP Fundamentals</span>
+              <span>intern2</span>
+            </figcaption>
+          </figure>
+        </div>
       </article>
 
       <!-- Petronas -->
@@ -92,11 +126,39 @@
           <li>Managed daily workspace cleanliness, digital file organization, and inventory tracking systems.</li>
           <li>Systematically organized store items and digital resources for streamlined operations.</li>
         </ul>
+
+        <div class="exp-gallery" aria-label="Petronas Jln Senawang-Paroi photos">
+          <figure class="exp-photo-card" data-lightbox="assets/img/petronas1.jpg" data-caption="Petronas Jln Senawang-Paroi — On-Duty Retail &amp; Operations Attire">
+            <img src="assets/img/petronas1.jpg" alt="Nik Arsyad in Petronas uniform during retail operations shift" />
+            <figcaption class="exp-photo-caption">
+              <span>On-Duty Operations Shift</span>
+              <span>petronas1</span>
+            </figcaption>
+          </figure>
+          <figure class="exp-photo-card" data-lightbox="assets/img/petronas2.jpg" data-caption="Petronas Jln Senawang-Paroi — Forecourt &amp; Mesra Station Operations">
+            <img src="assets/img/petronas2.jpg" alt="Nik Arsyad at the Petronas Mesra station forecourt" style="object-position:center 35%;" />
+            <figcaption class="exp-photo-caption">
+              <span>Station Forecourt &amp; Customer Ops</span>
+              <span>petronas2</span>
+            </figcaption>
+          </figure>
+        </div>
       </article>
     </section>
 
     <div id="page-pager-mount"></div>
   </main>
+
+  <!-- PHOTO LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="photo-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-caption">
+    <div class="modal-dialog" style="max-width:720px;padding:18px;">
+      <div class="modal-header" style="margin-bottom:14px;padding-bottom:12px;">
+        <h3 id="lb-caption" style="font-size:1.05rem;">Photo Preview</h3>
+        <button type="button" class="icon-btn" id="lb-close" aria-label="Close Preview">✕ Close</button>
+      </div>
+      <img id="lb-img" src="" alt="" style="width:100%;max-height:70vh;object-fit:contain;border-radius:var(--radius-sm);background:#050912;" />
+    </div>
+  </div>
 
   <div id="site-footer-mount"></div>
 
@@ -138,6 +200,21 @@
           document.getElementById('intern-phase-content').innerHTML = PHASES[btn.getAttribute('data-phase')];
         });
       });
+
+      // Lightbox click-to-enlarge
+      const lb = document.getElementById('photo-lightbox');
+      const lbImg = document.getElementById('lb-img');
+      const lbCap = document.getElementById('lb-caption');
+      document.querySelectorAll('[data-lightbox]').forEach(fig => {
+        fig.addEventListener('click', () => {
+          lbImg.src = fig.getAttribute('data-lightbox');
+          lbImg.alt = fig.getAttribute('data-caption') || '';
+          lbCap.textContent = fig.getAttribute('data-caption') || 'Photo Preview';
+          lb.classList.add('open');
+        });
+      });
+      document.getElementById('lb-close').addEventListener('click', () => lb.classList.remove('open'));
+      lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
     })();
   </script>
 </body>
