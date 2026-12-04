@@ -45,7 +45,7 @@
   --radius-full: 9999px;
 
   --nav-height: 72px;
-  --container-max: 1180px;
+  --container-max: clamp(1180px, 86vw, 2200px);
   --transition-fast: 160ms cubic-bezier(0.22, 1, 0.36, 1);
   --transition-base: 260ms cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -149,12 +149,12 @@ button, input, textarea, select {
   white-space: nowrap;
 }
 
-/* Container */
+/* Container (scales proportionally on wider/zoomed-out viewports) */
 .container {
   width: 100%;
   max-width: var(--container-max);
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 clamp(16px, 2.4vw, 72px);
 }
 
 /* Skip Link for Accessibility (HCI Universal Design) */
@@ -394,7 +394,7 @@ button, input, textarea, select {
    ========================================================================== */
 main {
   flex: 1;
-  padding: 40px 0 72px;
+  padding: clamp(28px, 3vw, 56px) 0 clamp(48px, 5vw, 88px);
 }
 
 h1, h2, h3, h4 {
@@ -404,7 +404,7 @@ h1, h2, h3, h4 {
 }
 
 .section-header {
-  margin-bottom: 32px;
+  margin-bottom: clamp(20px, 2.4vw, 38px);
 }
 
 .eyebrow {
@@ -514,7 +514,7 @@ h1, h2, h3, h4 {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  padding: 24px;
+  padding: clamp(18px, 1.8vw, 30px);
   box-shadow: var(--shadow-sm);
   backdrop-filter: blur(10px);
   transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
@@ -573,14 +573,14 @@ h1, h2, h3, h4 {
 /* Grid Helpers */
 .grid {
   display: grid;
-  gap: 22px;
+  gap: clamp(16px, 1.6vw, 28px);
 }
 .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
 .section-block {
-  margin-top: 52px;
+  margin-top: clamp(36px, 4vw, 68px);
 }
 
 /* Status Pulse Badge */
@@ -673,7 +673,7 @@ h1, h2, h3, h4 {
 
 .profile-card {
   position: relative;
-  padding: 28px;
+  padding: clamp(20px, 2vw, 34px);
   border-radius: var(--radius-lg);
   background: linear-gradient(160deg, var(--bg-card-solid), var(--bg-elevated));
   border: 1px solid var(--border-strong);
@@ -1251,16 +1251,18 @@ h1, h2, h3, h4 {
   transform: scale(1.04);
 }
 
-/* Project Card 2-Photo Gallery (compact side-by-side, captionless) */
+/* Project Card 2-Photo Gallery (side-by-side, uniform 16:9 ratio, clear gap, captionless) */
 .proj-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
-  margin-bottom: 14px;
+  gap: clamp(10px, 1vw, 16px);
+  margin-bottom: 16px;
 }
 
 .proj-photo-card {
   position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
   border-radius: var(--radius-sm);
   overflow: hidden;
   border: 1px solid var(--border-subtle);
@@ -1277,7 +1279,7 @@ h1, h2, h3, h4 {
 
 .proj-photo-card img {
   width: 100%;
-  aspect-ratio: 16 / 9;
+  height: 100%;
   object-fit: cover;
   object-position: center;
   display: block;
