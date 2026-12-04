@@ -63,6 +63,14 @@
           </p>
         </div>
         <div>
+          <div class="proj-gallery" aria-label="MyTaskHelper screenshots">
+            <figure class="proj-photo-card" data-lightbox="assets/img/mytaskhelper1.jpg">
+              <img src="assets/img/mytaskhelper1.jpg" alt="MyTaskHelper all assignment list console screen" style="object-fit:contain;background:#000000;" />
+            </figure>
+            <figure class="proj-photo-card" data-lightbox="assets/img/mytaskhelper2.jpg">
+              <img src="assets/img/mytaskhelper2.jpg" alt="MyTaskHelper Outlook calendar reminder notification" style="object-fit:contain;background:#0b111e;" />
+            </figure>
+          </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
             <span class="tag">C++</span><span class="tag">MySQL C API</span><span class="tag">CryptoAPI</span>
           </div>
@@ -95,6 +103,14 @@
           </p>
         </div>
         <div>
+          <div class="proj-gallery" aria-label="Geng Plastik Ija system screenshots">
+            <figure class="proj-photo-card" data-lightbox="assets/img/gpi1.jpg">
+              <img src="assets/img/gpi1.jpg" alt="Geng Plastik Ija web portal landing and login page" style="object-position:center top;" />
+            </figure>
+            <figure class="proj-photo-card" data-lightbox="assets/img/gpi2.jpg">
+              <img src="assets/img/gpi2.jpg" alt="Geng Plastik Ija staff recycling analytics chart" style="object-position:center top;" />
+            </figure>
+          </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
             <span class="tag">PHP 8.1.2</span><span class="tag">MySQL</span><span class="tag">15/15 Tests PASS</span>
           </div>
@@ -124,6 +140,14 @@
           </p>
         </div>
         <div>
+          <div class="proj-gallery" aria-label="OWASP WackoPicko and SQLi CTF screenshots">
+            <figure class="proj-photo-card" data-lightbox="assets/img/owasp1.png">
+              <img src="assets/img/owasp1.png" alt="OWASP WackoPicko vulnerable web application login page" style="object-fit:contain;background:#ffffff;" />
+            </figure>
+            <figure class="proj-photo-card" data-lightbox="assets/img/owasp2.jpg">
+              <img src="assets/img/owasp2.jpg" alt="SQL injection CTF challenge completion flag screenshot" style="object-fit:contain;background:#0b111e;" />
+            </figure>
+          </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
             <span class="tag">Burp Suite</span><span class="tag">Nmap</span><span class="tag">Kali Linux</span>
           </div>
@@ -151,6 +175,14 @@
           </p>
         </div>
         <div>
+          <div class="proj-gallery" aria-label="Laravel Jetstream portal screenshots">
+            <figure class="proj-photo-card" data-lightbox="assets/img/zoom1.jpg">
+              <img src="assets/img/zoom1.jpg" alt="Laravel Jetstream application dashboard view" style="object-position:center top;" />
+            </figure>
+            <figure class="proj-photo-card" data-lightbox="assets/img/zoom2.jpg">
+              <img src="assets/img/zoom2.jpg" alt="Laravel CRUD student list management table" style="object-position:center top;" />
+            </figure>
+          </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
             <span class="tag">Laravel</span><span class="tag">Vue.js</span><span class="tag">Docker</span>
           </div>
@@ -179,6 +211,14 @@
           </p>
         </div>
         <div>
+          <div class="proj-gallery" aria-label="Digital media and custom PC photos">
+            <figure class="proj-photo-card" data-lightbox="assets/img/digital1.jpg">
+              <img src="assets/img/digital1.jpg" alt="Live product demonstration stream at Pixel Craft" style="object-position:center 30%;" />
+            </figure>
+            <figure class="proj-photo-card" data-lightbox="assets/img/digital2.jpg">
+              <img src="assets/img/digital2.jpg" alt="Custom PC build hardware components on assembly bench" />
+            </figure>
+          </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
             <span class="tag">Adobe Photoshop</span><span class="tag">PC Hardware</span><span class="tag">Live Streaming</span>
           </div>
@@ -205,6 +245,17 @@
         <button type="button" class="icon-btn" id="pm-close" aria-label="Close Case Study">✕ Close</button>
       </div>
       <div id="pm-body"></div>
+    </div>
+  </div>
+
+  <!-- PHOTO LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Photo Preview">
+    <div class="modal-dialog" style="max-width:780px;padding:18px;">
+      <div class="modal-header" style="margin-bottom:14px;padding-bottom:12px;">
+        <h3 style="font-size:1.05rem;">Project Preview</h3>
+        <button type="button" class="icon-btn" id="lb-close" aria-label="Close Preview">✕ Close</button>
+      </div>
+      <img id="lb-img" src="" alt="" style="width:100%;max-height:72vh;object-fit:contain;border-radius:var(--radius-sm);background:#050912;" />
     </div>
   </div>
 
@@ -378,6 +429,20 @@ ID | Subj Code | Subject Name                 | Type         | Time Left
       });
 
       searchInput.addEventListener('input', filterProjects);
+
+      // Photo lightbox click-to-enlarge
+      const lb = document.getElementById('photo-lightbox');
+      const lbImg = document.getElementById('lb-img');
+      document.querySelectorAll('[data-lightbox]').forEach(fig => {
+        fig.addEventListener('click', () => {
+          lbImg.src = fig.getAttribute('data-lightbox');
+          const img = fig.querySelector('img');
+          lbImg.alt = img ? img.alt : 'Project preview';
+          lb.classList.add('open');
+        });
+      });
+      document.getElementById('lb-close').addEventListener('click', () => lb.classList.remove('open'));
+      lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
     })();
   </script>
 </body>
