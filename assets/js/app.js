@@ -1,7 +1,7 @@
 /* ==========================================================================
    NIK ARSYAD PORTFOLIO — CORE INTERACTIVE ENGINE
-   Demonstrates: Consistency, Immediate Feedback, Command Language (CLI),
-   Menu Selection, User Control & Freedom (Theme Toggle), Keyboard Shortcuts.
+   Demonstrates: Consistency, Immediate Feedback, Menu Selection,
+   User Control & Freedom (Theme Toggle), Keyboard Shortcuts.
    ========================================================================== */
 
 (function () {
@@ -115,11 +115,6 @@
           </nav>
 
           <div class="nav-actions">
-            <button type="button" class="icon-btn" id="open-cli-btn" title="Open Interactive CLI Terminal (Ctrl+K)">
-              <span style="font-family:var(--font-mono);color:var(--accent-primary);">&gt;_</span>
-              <span>CLI</span>
-              <span class="kbd-hint">Ctrl+K</span>
-            </button>
             <button type="button" class="icon-btn" id="theme-toggle-btn" title="Toggle Dark/Light Mode">
               <span id="theme-toggle-icon">◐</span>
               <span id="theme-toggle-label">${savedTheme === 'dark' ? 'Light' : 'Dark'}</span>
@@ -210,133 +205,10 @@
   }
 
   // ------------------------------------------------------------------------
-  // 5. Interactive Command Palette / CLI Terminal (Command Language Style)
+  // 5. Global keyboard shortcut (ESC to close modals)
   // ------------------------------------------------------------------------
-  const cliBackdrop = document.createElement('div');
-  cliBackdrop.className = 'modal-backdrop cli-modal';
-  cliBackdrop.id = 'cli-modal';
-  cliBackdrop.setAttribute('role', 'dialog');
-  cliBackdrop.setAttribute('aria-modal', 'true');
-  cliBackdrop.setAttribute('aria-label', 'Portfolio Interactive Terminal');
-  cliBackdrop.innerHTML = `
-    <div class="modal-dialog cli-dialog">
-      <div class="cli-header">
-        <span>nikarsyad@utem-ftmk:~/${currentPage.id} — Quick Console</span>
-        <button type="button" class="icon-btn" id="close-cli-btn" style="height:28px;padding:0 8px;background:#322a26;color:#f5ebe0;border-color:rgba(214,204,194,0.3);">ESC</button>
-      </div>
-      <div class="cli-body" id="cli-output">
-        <div style="color:#d5bdaf;">Nik Arsyad's Portfolio Console</div>
-        <div style="color:#b8aba1;">Type <span style="color:#a3b18a;">help</span> or pick a shortcut below.</div>
-      </div>
-      <div class="cli-quick-cmds">
-        <button type="button" class="cli-chip" data-cmd="help">help</button>
-        <button type="button" class="cli-chip" data-cmd="whoami">whoami</button>
-        <button type="button" class="cli-chip" data-cmd="academics">academics</button>
-        <button type="button" class="cli-chip" data-cmd="projects">projects</button>
-        <button type="button" class="cli-chip" data-cmd="skills">skills</button>
-        <button type="button" class="cli-chip" data-cmd="theme">theme</button>
-        <button type="button" class="cli-chip" data-cmd="goto projects">goto projects</button>
-      </div>
-      <form class="cli-input-row" id="cli-form">
-        <span style="color:#a3b18a;font-family:var(--font-mono);font-weight:700;">$</span>
-        <input type="text" id="cli-input" placeholder="Type command (e.g., whoami, goto projects, help)..." autocomplete="off" />
-      </form>
-    </div>
-  `;
-  document.body.appendChild(cliBackdrop);
-
-  const cliOutput = document.getElementById('cli-output');
-  const cliInput = document.getElementById('cli-input');
-  const cliForm = document.getElementById('cli-form');
-
-  function openCli() {
-    cliBackdrop.classList.add('open');
-    setTimeout(() => cliInput && cliInput.focus(), 60);
-  }
-
-  function closeCli() {
-    cliBackdrop.classList.remove('open');
-  }
-
-  const openCliBtn = document.getElementById('open-cli-btn');
-  if (openCliBtn) openCliBtn.addEventListener('click', openCli);
-  document.getElementById('close-cli-btn').addEventListener('click', closeCli);
-  cliBackdrop.addEventListener('click', (e) => {
-    if (e.target === cliBackdrop) closeCli();
-  });
-
-  function printCli(html) {
-    const line = document.createElement('div');
-    line.innerHTML = html;
-    cliOutput.appendChild(line);
-    cliOutput.scrollTop = cliOutput.scrollHeight;
-  }
-
-  function runCliCommand(raw) {
-    const cmd = raw.trim().toLowerCase();
-    if (!cmd) return;
-    printCli(`<span style="color:#a3b18a;">$</span> <span style="color:#f5ebe0;">${raw}</span>`);
-
-    if (cmd === 'help') {
-      printCli(`<div style="color:#e3d5ca;line-height:1.6;">
-        Available commands:<br>
-        • <span style="color:#d5bdaf;">whoami</span> — Display personal &amp; academic profile<br>
-        • <span style="color:#d5bdaf;">academics</span> — View UTeM &amp; PSMZA CGPA summary<br>
-        • <span style="color:#d5bdaf;">projects</span> — List major systems &amp; security reports<br>
-        • <span style="color:#d5bdaf;">skills</span> — List technical stacks &amp; languages<br>
-        • <span style="color:#d5bdaf;">goto &lt;page&gt;</span> — Navigate (home, academics, experience, projects, qualities, contact)<br>
-        • <span style="color:#d5bdaf;">theme</span> — Toggle Dark / Light theme<br>
-        • <span style="color:#d5bdaf;">clear</span> — Clear terminal output
-      </div>`);
-    } else if (cmd === 'whoami') {
-      printCli(`<span style="color:#e3d5ca;">Nik Arsyad bin Abdul Ghani | Matric: B032510601 | BITS @ FTMK UTeM | Seremban, Negeri Sembilan | nik.arsyad04@gmail.com</span>`);
-    } else if (cmd === 'academics') {
-      printCli(`<span style="color:#e3d5ca;">[2025–Present] UTeM — Bachelor of CS (Software Development) (Hons) · CGPA 3.59 (Sem 2)<br>[2022–2024] PSMZA — Diploma in Digital Technology (DDT) · CGPA 3.57</span>`);
-    } else if (cmd === 'projects') {
-      printCli(`<span style="color:#e3d5ca;">1. MyTaskHelper (C++ / MySQL / .ics — UTeM Workshop 1)<br>2. Geng Plastik Ija (GPI) Management System (PHP 8.1 / MySQL — PSMZA FYP)<br>3. OWASP WackoPicko Pentest &amp; CTF SQLi Writeups (NetbyteSEC)<br>4. Laravel Jetstream Inertia Zoom Portal (Docker / Vue.js / PrimeVue)</span>`);
-    } else if (cmd === 'skills') {
-      printCli(`<span style="color:#e3d5ca;">Code: C++, PHP, Laravel, Vue.js, SQL, HTML/CSS, Tailwind<br>Cyber: Nmap, Burp Suite, OWASP, Kali Linux, LFI/XSS/SQLi<br>Systems: Docker, VMware, vSphere, Custom PC Hardware &amp; Thermal Tuning</span>`);
-    } else if (cmd === 'theme') {
-      const curr = document.documentElement.getAttribute('data-theme');
-      const next = curr === 'dark' ? 'light' : 'dark';
-      applyTheme(next);
-      printCli(`<span style="color:#a3b18a;">Theme switched to ${next} mode.</span>`);
-    } else if (cmd === 'clear') {
-      cliOutput.innerHTML = '';
-    } else if (cmd.startsWith('goto ')) {
-      const target = cmd.replace('goto ', '').trim();
-      const match = PAGES.find(p => p.id === target || p.title.toLowerCase().includes(target));
-      if (match) {
-        printCli(`<span style="color:#d5bdaf;">Navigating to ${match.title} (${match.href})...</span>`);
-        setTimeout(() => { window.location.href = match.href; }, 350);
-      } else {
-        printCli(`<span style="color:#cf938b;">Unknown page "${target}". Try: home, academics, experience, projects, qualities, contact.</span>`);
-      }
-    } else {
-      printCli(`<span style="color:#cf938b;">Command not found: "${cmd}". Type "help" for available commands.</span>`);
-    }
-  }
-
-  cliForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    runCliCommand(cliInput.value);
-    cliInput.value = '';
-  });
-
-  cliBackdrop.querySelectorAll('.cli-chip').forEach(btn => {
-    btn.addEventListener('click', () => {
-      runCliCommand(btn.getAttribute('data-cmd'));
-    });
-  });
-
-  // Global keyboard shortcuts (Ctrl+K for CLI, ESC to close modals)
   document.addEventListener('keydown', (e) => {
-    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
-      e.preventDefault();
-      if (cliBackdrop.classList.contains('open')) closeCli();
-      else openCli();
-    } else if (e.key === 'Escape') {
-      closeCli();
+    if (e.key === 'Escape') {
       document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
     }
   });

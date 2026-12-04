@@ -12,10 +12,9 @@ High-fidelity 6-page personal digital portfolio built for the Human-Computer Int
 
 ## Interactive Features
 - **Dark / Light Mode Toggle** (top-right header)
-- **Built-in Interactive CLI Terminal** (`>_ CLI` button or `Ctrl+K`) supporting `help`, `whoami`, `academics`, `projects`, `skills`, `theme`, `goto <page>`
 - **Project Search & Filter + Case Study Modals**
 - **20-Week Internship Logbook Explorer**
-- **Real-time Form Validation & Toast Feedback**
+- **One-Click Contact Copy & vCard (.vcf) Export**
 
 ## How to Get a Live Website Link (Free, 30 Seconds)
 Option A — **Netlify Drop** (No CLI needed):
