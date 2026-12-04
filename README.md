@@ -6,9 +6,9 @@ High-fidelity 6-page personal digital portfolio built for the Human-Computer Int
 1. **`index.html`** — Home / Executive Overview (Career Objective, KPIs, Interactive Track Switcher, Sitemap)
 2. **`academics.html`** — Academic History (UTeM Degree CGPA 3.59 Sem 2, PSMZA Diploma CGPA 3.57, CGPA SVG Chart, Supervisors)
 3. **`experience.html`** — Work & Industrial Training (Pixel Craft, Interactive 20-Week NetbyteSEC Logbook Explorer, Petronas)
-4. **`projects.html`** — Work Produced / Created (7 Works with Live Search, Category Filter & Interactive Case Study Modals)
+4. **`projects.html`** — Work Produced / Created (5 Works with Live Search, Category Filter & Interactive Case Study Modals)
 5. **`qualities.html`** — Personal Qualities, Technical Skills Matrix & Languages Spoken
-6. **`contact.html`** — Personal & Contact Details, Quick Copy, vCard (.vcf) Export, Validated Inquiry Form, References
+6. **`contact.html`** — Personal & Contact Details, Quick Copy, vCard (.vcf) Export, References
 
 ## Interactive Features
 - **Dark / Light Mode Toggle** (top-right header)

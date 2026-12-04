@@ -25,7 +25,7 @@
     <!-- FILTER & SEARCH TOOLBAR (Information Organization + Direct Manipulation) -->
     <div class="filter-toolbar">
       <div class="pill-tabs" id="project-filters" style="margin-bottom:0;">
-        <button type="button" class="pill-tab active" data-cat="all">All (7)</button>
+        <button type="button" class="pill-tab active" data-cat="all">All (5)</button>
         <button type="button" class="pill-tab" data-cat="software">Software &amp; Web</button>
         <button type="button" class="pill-tab" data-cat="cyber">Cybersecurity</button>
         <button type="button" class="pill-tab" data-cat="desktop">C++ &amp; Desktop</button>
@@ -158,62 +158,7 @@
         </div>
       </article>
 
-      <!-- 5. Employee Management CRUD System -->
-      <article class="card card-interactive project-card" data-cat="software" data-keywords="employee management crud php html css mysql fullstack">
-        <div>
-          <div class="project-thumb" style="margin-bottom:16px;">
-            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;font-family:var(--font-mono);font-size:0.72rem;">
-              <div style="padding:8px;border-radius:6px;background:var(--emerald-soft);color:var(--accent-secondary);">CREATE</div>
-              <div style="padding:8px;border-radius:6px;background:var(--accent-soft);color:var(--accent-primary);">READ</div>
-              <div style="padding:8px;border-radius:6px;background:rgba(245,158,11,0.12);color:var(--accent-amber);">UPDATE</div>
-              <div style="padding:8px;border-radius:6px;background:rgba(244,63,94,0.12);color:var(--accent-rose);">DELETE</div>
-            </div>
-          </div>
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <span class="tag tag-emerald">Web Application</span>
-            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">PHP / MySQL</span>
-          </div>
-          <h2 style="font-size:1.18rem;margin-bottom:8px;">Employee Management System</h2>
-          <p style="font-size:0.88rem;color:var(--text-secondary);">
-            Full-stack web application implementing complete Create, Read, Update, and Delete (CRUD) employee record workflows with clean HTML/CSS views and MySQL storage.
-          </p>
-        </div>
-        <div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
-            <span class="tag">PHP</span><span class="tag">HTML/CSS</span><span class="tag">MySQL</span>
-          </div>
-          <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" data-modal="employee">Inspect Case Study →</button>
-        </div>
-      </article>
-
-      <!-- 6. Restaurant Ordering & Billing Program -->
-      <article class="card card-interactive project-card" data-cat="desktop" data-keywords="restaurant ordering automated billing python visual studio desktop">
-        <div>
-          <div class="project-thumb" style="margin-bottom:16px;">
-            <div style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-secondary);">
-              <div style="color:var(--accent-amber);font-weight:700;">[POS Receipt Engine]</div>
-              <div>Itemized Order + Tax Calc</div>
-              <div style="color:var(--accent-secondary);">Automated Total Billing ✓</div>
-            </div>
-          </div>
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-            <span class="tag tag-amber">Desktop App</span>
-            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">Python</span>
-          </div>
-          <h2 style="font-size:1.18rem;margin-bottom:8px;">Restaurant Ordering &amp; Billing</h2>
-          <p style="font-size:0.88rem;color:var(--text-secondary);">
-            Desktop-based restaurant order intake and automated bill calculation application built using Python and Microsoft Visual Studio.
-          </p>
-        </div>
-        <div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
-            <span class="tag">Python</span><span class="tag">Visual Studio</span><span class="tag">Automation</span>
-          </div>
-          <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" data-modal="restaurant">Inspect Case Study →</button>
-        </div>
-      </article>
-
-      <!-- 7. Graphic Design & Custom PC Builds -->
+      <!-- 5. Graphic Design & Custom PC Builds -->
       <article class="card card-interactive project-card" data-cat="media" data-keywords="adobe photoshop graphic design digital marketing pixel craft pc assembly benchmarking thermal live stream">
         <div>
           <div class="project-thumb" style="margin-bottom:16px;">
@@ -364,30 +309,6 @@ ID | Subj Code | Subject Name                 | Type         | Time Left
               <li>Implemented <code>ZoomController</code>, <code>UserController</code>, <code>StoreZoomRequest</code>, <code>UpdateZoomRequest</code>, and authorization via <code>ZoomPolicy</code>.</li>
               <li>Configured <code>DatabaseSeeder</code>, <code>UserSeeder</code>, and Model Factories for repeatable test seeding.</li>
               <li>Integrated PrimeVue auto-imports, Tailwind CSS styling, and Inertia.js SPA CRUD flows (index, create, edit, delete).</li>
-            </ul>`
-        },
-        employee: {
-          badge: 'Full-Stack Web Development',
-          title: 'Employee Management CRUD Web System',
-          html: `
-            <p style="color:var(--text-secondary);margin-bottom:14px;">
-              Designed and deployed a full-stack web application enabling HR/admin staff to manage employee records efficiently.
-            </p>
-            <ul class="clean-list">
-              <li>Implemented complete <strong>CRUD</strong> (Create, Read, Update, Delete) operations backed by a relational MySQL database.</li>
-              <li>Built responsive server-rendered forms and tabular directories using PHP, HTML5, and CSS3.</li>
-            </ul>`
-        },
-        restaurant: {
-          badge: 'Desktop Application Development',
-          title: 'Restaurant Ordering &amp; Automated Billing System',
-          html: `
-            <p style="color:var(--text-secondary);margin-bottom:14px;">
-              Desktop point-of-sale and order calculation utility developed using Python in Microsoft Visual Studio.
-            </p>
-            <ul class="clean-list">
-              <li>Automates menu item selection, quantity aggregation, and itemized bill calculation to eliminate manual arithmetic errors.</li>
-              <li>Structured modular calculation routines for quick order updates and clear receipt output.</li>
             </ul>`
         },
         media: {

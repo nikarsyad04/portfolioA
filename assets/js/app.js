@@ -295,7 +295,7 @@
     } else if (cmd === 'projects') {
       printCli(`<span style="color:#cbd5e1;">1. MyTaskHelper (C++ / MySQL / .ics — UTeM Workshop 1)<br>2. Geng Plastik Ija (GPI) Management System (PHP 8.1 / MySQL — PSMZA FYP)<br>3. OWASP WackoPicko Pentest &amp; CTF SQLi Writeups (NetbyteSEC)<br>4. Laravel Jetstream Inertia Zoom Portal (Docker / Vue.js / PrimeVue)</span>`);
     } else if (cmd === 'skills') {
-      printCli(`<span style="color:#cbd5e1;">Code: C++, PHP, Laravel, Vue.js, Python, SQL, HTML/CSS, Tailwind<br>Cyber: Nmap, Burp Suite, OWASP, Kali Linux, LFI/XSS/SQLi<br>Systems: Docker, VMware, vSphere, Custom PC Hardware &amp; Thermal Tuning</span>`);
+      printCli(`<span style="color:#cbd5e1;">Code: C++, PHP, Laravel, Vue.js, SQL, HTML/CSS, Tailwind<br>Cyber: Nmap, Burp Suite, OWASP, Kali Linux, LFI/XSS/SQLi<br>Systems: Docker, VMware, vSphere, Custom PC Hardware &amp; Thermal Tuning</span>`);
     } else if (cmd === 'theme') {
       const curr = document.documentElement.getAttribute('data-theme');
       const next = curr === 'dark' ? 'light' : 'dark';

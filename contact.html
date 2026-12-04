@@ -18,13 +18,13 @@
       <span class="eyebrow">Page 06 · Personal &amp; Contact Details</span>
       <h1 class="page-title">Get In <span class="gradient-text">Touch</span></h1>
       <p class="page-lead">
-        Available for software development internships, cybersecurity roles, and technical collaborations. Use the quick-copy contact cards or the validated inquiry form below.
+        Available for software development internships, cybersecurity roles, and technical collaborations. Use the quick-copy contact cards or download my vCard below.
       </p>
     </section>
 
     <div class="grid grid-2" style="align-items:start;">
-      <!-- LEFT: PERSONAL DETAILS & REFERENCES -->
-      <section class="grid" style="gap:22px;" aria-label="Direct Contact Information">
+      <!-- LEFT: PERSONAL DETAILS -->
+      <section aria-label="Direct Contact Information">
         <div class="card" style="border-color:var(--border-strong);">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
             <div style="display:flex;align-items:center;gap:12px;">
@@ -81,67 +81,23 @@
             <a href="mailto:nik.arsyad04@gmail.com" class="btn btn-secondary btn-sm">Open Mail Client</a>
           </div>
         </div>
-
-        <div class="card">
-          <h3 style="font-size:1.15rem;margin-bottom:12px;">Professional References</h3>
-          <div style="display:grid;gap:12px;">
-            <div style="padding:12px;border-radius:var(--radius-sm);background:var(--bg-primary);border:1px solid var(--border-subtle);">
-              <div style="font-weight:700;">Puan Nor Zilaila binti Jaafar</div>
-              <div style="font-size:0.86rem;color:var(--text-muted);">Academic Advisor · Tel: <span style="font-family:var(--font-mono);color:var(--accent-primary);">013-9306250</span></div>
-            </div>
-            <div style="padding:12px;border-radius:var(--radius-sm);background:var(--bg-primary);border:1px solid var(--border-subtle);">
-              <div style="font-weight:700;">Muhammad Muzammil bin Abu Ubaid</div>
-              <div style="font-size:0.86rem;color:var(--text-muted);">Retail Outlet Supervisor, Pixel Craft · Tel: <span style="font-family:var(--font-mono);color:var(--accent-primary);">014-9378912</span></div>
-            </div>
-          </div>
-        </div>
       </section>
 
-      <!-- RIGHT: VALIDATED INQUIRY FORM (HCI Form Fill-In + Constraints + Feedback) -->
-      <section class="card" aria-label="Send an Inquiry">
-        <span class="tag tag-emerald" style="margin-bottom:10px;">Form Fill-In &amp; Error Prevention</span>
-        <h2 style="font-size:1.3rem;margin-bottom:6px;">Send a Message</h2>
-        <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:20px;">
-          Demonstrating live HCI input constraints and immediate validation feedback.
+      <!-- RIGHT: PROFESSIONAL REFERENCES -->
+      <section class="card" aria-label="Professional References">
+        <h2 style="font-size:1.3rem;margin-bottom:6px;">Professional References</h2>
+        <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:16px;">
+          Academic and industry supervisors available for verification upon request.
         </p>
-
-        <form id="contact-form" novalidate>
-          <div class="form-group">
-            <label for="c-name" class="form-label"><span>Your Name *</span></label>
-            <input type="text" id="c-name" class="form-control" placeholder="e.g., Ahmad / HR Recruiter" required />
-            <div class="field-feedback" id="err-name"></div>
+        <div style="display:grid;gap:12px;">
+          <div style="padding:14px;border-radius:var(--radius-sm);background:var(--bg-primary);border:1px solid var(--border-subtle);">
+            <div style="font-weight:700;">Puan Nor Zilaila binti Jaafar</div>
+            <div style="font-size:0.86rem;color:var(--text-muted);margin-top:2px;">Academic Advisor · Tel: <span style="font-family:var(--font-mono);color:var(--accent-primary);">013-9306250</span></div>
           </div>
-
-          <div class="form-group">
-            <label for="c-email" class="form-label"><span>Email Address *</span></label>
-            <input type="email" id="c-email" class="form-control" placeholder="name@company.com" required />
-            <div class="field-feedback" id="err-email"></div>
+          <div style="padding:14px;border-radius:var(--radius-sm);background:var(--bg-primary);border:1px solid var(--border-subtle);">
+            <div style="font-weight:700;">Muhammad Muzammil bin Abu Ubaid</div>
+            <div style="font-size:0.86rem;color:var(--text-muted);margin-top:2px;">Retail Outlet Supervisor, Pixel Craft · Tel: <span style="font-family:var(--font-mono);color:var(--accent-primary);">014-9378912</span></div>
           </div>
-
-          <div class="form-group">
-            <label for="c-topic" class="form-label"><span>Inquiry Type</span></label>
-            <select id="c-topic" class="form-control">
-              <option value="Internship / Job Opportunity">Internship / Job Opportunity</option>
-              <option value="Software Development Project">Software Development Project</option>
-              <option value="Cybersecurity / Pentesting Inquiry">Cybersecurity / Pentesting Inquiry</option>
-              <option value="Custom PC / Hardware Consultation">Custom PC / Hardware Consultation</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="c-msg" class="form-label">
-              <span>Message *</span>
-              <span id="msg-counter" style="font-family:var(--font-mono);color:var(--text-muted);">0 / 300</span>
-            </label>
-            <textarea id="c-msg" rows="4" maxlength="300" class="form-control" placeholder="Write at least 15 characters about your opportunity or question..." required></textarea>
-            <div class="field-feedback" id="err-msg"></div>
-          </div>
-
-          <button type="submit" class="btn btn-primary" style="width:100%;">Validate &amp; Send Inquiry →</button>
-        </form>
-
-        <div id="form-success-banner" style="display:none;margin-top:16px;padding:14px;border-radius:var(--radius-sm);background:var(--emerald-soft);border:1px solid rgba(16,185,129,0.4);color:var(--accent-secondary);font-size:0.9rem;">
-          <strong>✓ Inquiry Prepared!</strong> Validation passed. You can also reach Nik Arsyad directly at <strong>nik.arsyad04@gmail.com</strong>.
         </div>
       </section>
     </div>
@@ -176,58 +132,6 @@
         a.click();
         URL.revokeObjectURL(url);
         window.showToast('Downloaded Nik_Arsyad.vcf contact card');
-      });
-
-      // Live Form Validation (Constraints & Feedback)
-      const nameEl = document.getElementById('c-name');
-      const emailEl = document.getElementById('c-email');
-      const msgEl = document.getElementById('c-msg');
-      const counter = document.getElementById('msg-counter');
-
-      function checkName() {
-        const ok = nameEl.value.trim().length >= 2;
-        nameEl.className = 'form-control ' + (ok ? 'valid' : 'invalid');
-        const fb = document.getElementById('err-name');
-        fb.textContent = ok ? '✓ Looks good' : 'Please enter at least 2 characters.';
-        fb.className = 'field-feedback ' + (ok ? 'ok' : 'error');
-        return ok;
-      }
-
-      function checkEmail() {
-        const ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value.trim());
-        emailEl.className = 'form-control ' + (ok ? 'valid' : 'invalid');
-        const fb = document.getElementById('err-email');
-        fb.textContent = ok ? '✓ Valid email format' : 'Enter a valid email (e.g., name@domain.com).';
-        fb.className = 'field-feedback ' + (ok ? 'ok' : 'error');
-        return ok;
-      }
-
-      function checkMsg() {
-        const len = msgEl.value.trim().length;
-        counter.textContent = `${msgEl.value.length} / 300`;
-        const ok = len >= 15;
-        msgEl.className = 'form-control ' + (ok ? 'valid' : 'invalid');
-        const fb = document.getElementById('err-msg');
-        fb.textContent = ok ? '✓ Message length meets requirement' : `Please write at least 15 characters (${15 - len} more).`;
-        fb.className = 'field-feedback ' + (ok ? 'ok' : 'error');
-        return ok;
-      }
-
-      nameEl.addEventListener('input', checkName);
-      emailEl.addEventListener('input', checkEmail);
-      msgEl.addEventListener('input', checkMsg);
-
-      document.getElementById('contact-form').addEventListener('submit', (e) => {
-        e.preventDefault();
-        const v1 = checkName();
-        const v2 = checkEmail();
-        const v3 = checkMsg();
-        if (v1 && v2 && v3) {
-          document.getElementById('form-success-banner').style.display = 'block';
-          window.showToast('Inquiry validated and ready!');
-        } else {
-          window.showToast('Please fix highlighted fields before submitting.');
-        }
       });
     })();
   </script>
