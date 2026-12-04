@@ -18,7 +18,7 @@
       <span class="eyebrow">Personal &amp; Contact Details</span>
       <h1 class="page-title">Get In <em>Touch</em></h1>
       <p class="page-lead">
-        Available for software development internships, cybersecurity roles, and technical collaborations. Use the quick-copy contact cards or download my vCard below.
+        Available for software development internships, cybersecurity roles, and technical collaborations. Use the quick-copy contact cards below.
       </p>
     </section>
 
@@ -75,11 +75,6 @@
               <a href="https://www.linkedin.com/in/nikarsyad04/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Open ↗</a>
             </div>
           </div>
-
-          <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-primary btn-sm" id="download-vcard-btn">Download Contact Card (.vcf)</button>
-            <a href="mailto:nik.arsyad04@gmail.com" class="btn btn-secondary btn-sm">Open Mail Client</a>
-          </div>
         </div>
       </section>
 
@@ -108,32 +103,5 @@
   <div id="site-footer-mount"></div>
 
   <script src="assets/js/app.js"></script>
-  <script>
-    (function () {
-      // vCard Download (.vcf)
-      document.getElementById('download-vcard-btn').addEventListener('click', () => {
-        const vcf = [
-          'BEGIN:VCARD',
-          'VERSION:3.0',
-          'FN:Nik Arsyad bin Abdul Ghani',
-          'ORG:UTeM FTMK (BITS)',
-          'TITLE:Software Developer & Cybersecurity Student',
-          'TEL;TYPE=CELL:017-3457318',
-          'EMAIL:nik.arsyad04@gmail.com',
-          'ADR;TYPE=HOME:;;Seremban;Negeri Sembilan;;Malaysia',
-          'URL:https://www.linkedin.com/in/nikarsyad04/',
-          'END:VCARD'
-        ].join('\n');
-        const blob = new Blob([vcf], { type: 'text/vcard' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'Nik_Arsyad.vcf';
-        a.click();
-        URL.revokeObjectURL(url);
-        window.showToast('Downloaded Nik_Arsyad.vcf contact card');
-      });
-    })();
-  </script>
 </body>
 </html>

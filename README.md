@@ -8,13 +8,13 @@ High-fidelity 6-page personal digital portfolio built for the Human-Computer Int
 3. **`experience.html`** — Work & Industrial Training (Pixel Craft, Interactive 20-Week NetbyteSEC Logbook Explorer, Petronas)
 4. **`projects.html`** — Work Produced / Created (5 Works with Live Search, Category Filter & Interactive Case Study Modals)
 5. **`qualities.html`** — Personal Qualities, Technical Skills Matrix & Languages Spoken
-6. **`contact.html`** — Personal & Contact Details, Quick Copy, vCard (.vcf) Export, References
+6. **`contact.html`** — Personal & Contact Details, Quick Copy, References
 
 ## Interactive Features
 - **Dark / Light Mode Toggle** (top-right header)
 - **Project Search & Filter + Case Study Modals**
 - **20-Week Internship Logbook Explorer**
-- **One-Click Contact Copy & vCard (.vcf) Export**
+- **One-Click Contact Copy & Toast Feedback**
 
 ## How to Get a Live Website Link (Free, 30 Seconds)
 Option A — **Netlify Drop** (No CLI needed):
