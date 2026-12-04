@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nik Arsyad | Work Produced &amp; Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="projects">
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="container">
+    <section class="section-header">
+      <span class="eyebrow">Page 04 · Work Produced &amp; Created</span>
+      <h1 class="page-title">Academic, Security &amp; <span class="gradient-text">Engineering Works</span></h1>
+      <p class="page-lead">
+        A curated compilation of systems built throughout my UTeM Degree, PSMZA Diploma Final Year Project, NetbyteSEC Cybersecurity Internship, and creative/hardware practice. Click <strong>Inspect Case Study</strong> on any project for architecture &amp; test details.
+      </p>
+    </section>
+
+    <!-- FILTER & SEARCH TOOLBAR (Information Organization + Direct Manipulation) -->
+    <div class="filter-toolbar">
+      <div class="pill-tabs" id="project-filters" style="margin-bottom:0;">
+        <button type="button" class="pill-tab active" data-cat="all">All (7)</button>
+        <button type="button" class="pill-tab" data-cat="software">Software &amp; Web</button>
+        <button type="button" class="pill-tab" data-cat="cyber">Cybersecurity</button>
+        <button type="button" class="pill-tab" data-cat="desktop">C++ &amp; Desktop</button>
+        <button type="button" class="pill-tab" data-cat="media">Design &amp; Hardware</button>
+      </div>
+
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <label for="project-search" class="sr-only">Search projects</label>
+        <input type="search" id="project-search" placeholder="Filter by keyword (e.g., MySQL, Laravel, XSS)..." />
+      </div>
+    </div>
+
+    <!-- PROJECT CARDS GRID -->
+    <section class="grid grid-3" id="projects-grid" aria-label="Project Showcase">
+      <!-- 1. MyTaskHelper -->
+      <article class="card card-interactive project-card" data-cat="desktop software" data-keywords="mytaskhelper utem workshop 1 c++ mysql sha-256 ics chrono">
+        <div>
+          <div class="project-thumb" style="margin-bottom:16px;">
+            <div class="terminal-mock" style="border:none;padding:6px;background:transparent;">
+              <div class="term-dots"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span></div>
+              <div style="color:#22d3ee;font-weight:700;">MY PRIORITY WORK LIST (TOP 7)</div>
+              <div style="color:#94a3b8;font-size:0.71rem;">26 BLLW1142 Quiz   | 3d 12h left</div>
+              <div style="color:#94a3b8;font-size:0.71rem;">23 BITI1223 Midterm| 4d 15h left</div>
+              <div style="color:#10b981;font-size:0.71rem;">[System] .ics calendar exported!</div>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag tag-cyan">UTeM Workshop 1</span>
+            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">C++ / MySQL</span>
+          </div>
+          <h2 style="font-size:1.18rem;margin-bottom:8px;">MyTaskHelper</h2>
+          <p style="font-size:0.88rem;color:var(--text-secondary);">
+            Priority-sorted assignment deadline tracker for FTMK BITS students with SHA-256 auth, &lt;chrono&gt; 24h countdown, arrow-key menus, and .ics calendar export.
+          </p>
+        </div>
+        <div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span class="tag">C++</span><span class="tag">MySQL C API</span><span class="tag">CryptoAPI</span>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" data-modal="mytaskhelper">Inspect Case Study →</button>
+        </div>
+      </article>
+
+      <!-- 2. Geng Plastik Ija (GPI) -->
+      <article class="card card-interactive project-card" data-cat="software" data-keywords="geng plastik ija gpi fyp diploma psmza php mysql spiral model analytics certificate">
+        <div>
+          <div class="project-thumb" style="margin-bottom:16px;">
+            <!-- Mini SVG Recycling Chart Preview -->
+            <svg viewBox="0 0 260 110" width="100%" aria-label="GPI Recycling Volume Chart Preview">
+              <text x="10" y="18" fill="#10b981" font-family="monospace" font-size="10" font-weight="700">GPI RECYCLING ANALYTICS (KG)</text>
+              <rect x="20" y="65" width="26" height="30" rx="4" fill="#06b6d4" />
+              <rect x="60" y="45" width="26" height="50" rx="4" fill="#10b981" />
+              <rect x="100" y="30" width="26" height="65" rx="4" fill="#f59e0b" />
+              <rect x="140" y="55" width="26" height="40" rx="4" fill="#8b5cf6" />
+              <rect x="180" y="38" width="26" height="57" rx="4" fill="#10b981" />
+              <rect x="220" y="25" width="26" height="70" rx="4" fill="#06b6d4" />
+            </svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag tag-emerald">Diploma FYP</span>
+            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">PHP 8.1 / MySQL</span>
+          </div>
+          <h2 style="font-size:1.18rem;margin-bottom:8px;">Geng Plastik Ija (GPI) System</h2>
+          <p style="font-size:0.88rem;color:var(--text-secondary);">
+            3-role community plastic collection &amp; sorting platform (Admin, Staff, Member) built using the Spiral Model with data charts and digital certificate issuance.
+          </p>
+        </div>
+        <div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span class="tag">PHP 8.1.2</span><span class="tag">MySQL</span><span class="tag">15/15 Tests PASS</span>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" data-modal="gpi">Inspect Case Study →</button>
+        </div>
+      </article>
+
+      <!-- 3. OWASP WackoPicko Pentest & SQLi CTF -->
+      <article class="card card-interactive project-card" data-cat="cyber" data-keywords="owasp wackopicko pentest nmap burp suite xss sql injection ctf lfi idor netbytesec kali">
+        <div>
+          <div class="project-thumb" style="margin-bottom:16px;">
+            <div class="terminal-mock" style="border:none;padding:6px;background:transparent;">
+              <div class="term-dots"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span></div>
+              <div style="color:#f43f5e;font-weight:700;">$ nmap 192.168.8.32</div>
+              <div style="color:#cbd5e1;font-size:0.71rem;">22/tcp ssh | 80/tcp http | 8080 proxy</div>
+              <div style="color:#f59e0b;font-size:0.71rem;">Found: XSS, SQLi, IDOR, Logic Flaw</div>
+              <div style="color:#10b981;font-size:0.71rem;">CTF Level 1–5 Flags Captured ✓</div>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag tag-rose">Cybersecurity</span>
+            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">NetbyteSEC</span>
+          </div>
+          <h2 style="font-size:1.18rem;margin-bottom:8px;">OWASP Pentest &amp; SQLi CTF</h2>
+          <p style="font-size:0.88rem;color:var(--text-secondary);">
+            84-page security assessment on OWASP WackoPicko &amp; Metasploitable labs (XSS, SQLi, Coupon Logic Flaw, IDOR, LFI) plus 5-level SQLi CTF exploitation reports.
+          </p>
+        </div>
+        <div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span class="tag">Burp Suite</span><span class="tag">Nmap</span><span class="tag">Kali Linux</span>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" data-modal="pentest">Inspect Case Study →</button>
+        </div>
+      </article>
+
+      <!-- 4. Laravel Jetstream Inertia Zoom Portal -->
+      <article class="card card-interactive project-card" data-cat="software" data-keywords="laravel jetstream inertia vuejs primevue tailwind docker zoom payment crud erd">
+        <div>
+          <div class="project-thumb" style="margin-bottom:16px;">
+            <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--accent-primary);">
+              <div>ZoomController.php · ZoomPolicy.php</div>
+              <div style="color:var(--text-muted);margin-top:4px;">+ StoreZoomRequest &amp; UpdateZoomRequest</div>
+              <div style="color:var(--accent-secondary);margin-top:4px;">Docker (Ubuntu) · Inertia + PrimeVue.js</div>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag tag-cyan">Full-Stack Web</span>
+            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">NetbyteSEC</span>
+          </div>
+          <h2 style="font-size:1.18rem;margin-bottom:8px;">Zoom Payment &amp; CRUD Portal</h2>
+          <p style="font-size:0.88rem;color:var(--text-secondary);">
+            Containerized Laravel Jetstream + Inertia.js + Vue.js application featuring ERD modeling, FormRequest validation, Policies, Factories/Seeders, and PrimeVue UI.
+          </p>
+        </div>
+        <div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span class="tag">Laravel</span><span class="tag">Vue.js</span><span class="tag">Docker</span>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" data-modal="laravel">Inspect Case Study →</button>
+        </div>
+      </article>
+
+      <!-- 5. Employee Management CRUD System -->
+      <article class="card card-interactive project-card" data-cat="software" data-keywords="employee management crud php html css mysql fullstack">
+        <div>
+          <div class="project-thumb" style="margin-bottom:16px;">
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;font-family:var(--font-mono);font-size:0.72rem;">
+              <div style="padding:8px;border-radius:6px;background:var(--emerald-soft);color:var(--accent-secondary);">CREATE</div>
+              <div style="padding:8px;border-radius:6px;background:var(--accent-soft);color:var(--accent-primary);">READ</div>
+              <div style="padding:8px;border-radius:6px;background:rgba(245,158,11,0.12);color:var(--accent-amber);">UPDATE</div>
+              <div style="padding:8px;border-radius:6px;background:rgba(244,63,94,0.12);color:var(--accent-rose);">DELETE</div>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag tag-emerald">Web Application</span>
+            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">PHP / MySQL</span>
+          </div>
+          <h2 style="font-size:1.18rem;margin-bottom:8px;">Employee Management System</h2>
+          <p style="font-size:0.88rem;color:var(--text-secondary);">
+            Full-stack web application implementing complete Create, Read, Update, and Delete (CRUD) employee record workflows with clean HTML/CSS views and MySQL storage.
+          </p>
+        </div>
+        <div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span class="tag">PHP</span><span class="tag">HTML/CSS</span><span class="tag">MySQL</span>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" data-modal="employee">Inspect Case Study →</button>
+        </div>
+      </article>
+
+      <!-- 6. Restaurant Ordering & Billing Program -->
+      <article class="card card-interactive project-card" data-cat="desktop" data-keywords="restaurant ordering automated billing python visual studio desktop">
+        <div>
+          <div class="project-thumb" style="margin-bottom:16px;">
+            <div style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-secondary);">
+              <div style="color:var(--accent-amber);font-weight:700;">[POS Receipt Engine]</div>
+              <div>Itemized Order + Tax Calc</div>
+              <div style="color:var(--accent-secondary);">Automated Total Billing ✓</div>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag tag-amber">Desktop App</span>
+            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">Python</span>
+          </div>
+          <h2 style="font-size:1.18rem;margin-bottom:8px;">Restaurant Ordering &amp; Billing</h2>
+          <p style="font-size:0.88rem;color:var(--text-secondary);">
+            Desktop-based restaurant order intake and automated bill calculation application built using Python and Microsoft Visual Studio.
+          </p>
+        </div>
+        <div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span class="tag">Python</span><span class="tag">Visual Studio</span><span class="tag">Automation</span>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" data-modal="restaurant">Inspect Case Study →</button>
+        </div>
+      </article>
+
+      <!-- 7. Graphic Design & Custom PC Builds -->
+      <article class="card card-interactive project-card" data-cat="media" data-keywords="adobe photoshop graphic design digital marketing pixel craft pc assembly benchmarking thermal live stream">
+        <div>
+          <div class="project-thumb" style="margin-bottom:16px;">
+            <div style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-secondary);">
+              <div style="color:var(--accent-violet);font-weight:700;">Creative + Hardware Media</div>
+              <div>• Adobe Photoshop Visual Assets</div>
+              <div>• Pixel Craft Custom PC Benchmarks</div>
+              <div>• Live Stream Product Demos</div>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag tag-violet">Design &amp; Hardware</span>
+            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">Photoshop / PC</span>
+          </div>
+          <h2 style="font-size:1.18rem;margin-bottom:8px;">Digital Media &amp; Custom PC Systems</h2>
+          <p style="font-size:0.88rem;color:var(--text-secondary);">
+            Adobe Photoshop marketing graphics paired with custom high-performance PC builds, thermal tuning, and live stream hardware benchmarking at Pixel Craft.
+          </p>
+        </div>
+        <div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span class="tag">Adobe Photoshop</span><span class="tag">PC Hardware</span><span class="tag">Live Streaming</span>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" style="width:100%;" data-modal="media">Inspect Case Study →</button>
+        </div>
+      </article>
+    </section>
+
+    <div id="empty-projects-msg" class="card" style="display:none;text-align:center;margin-top:20px;">
+      <p style="color:var(--text-muted);">No matching projects found. Try clearing your filter or search keyword.</p>
+    </div>
+
+    <div id="page-pager-mount"></div>
+  </main>
+
+  <!-- CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="tag tag-cyan" id="pm-badge" style="margin-bottom:8px;">Project</span>
+          <h2 id="pm-title" style="font-size:1.45rem;">Project Title</h2>
+        </div>
+        <button type="button" class="icon-btn" id="pm-close" aria-label="Close Case Study">✕ Close</button>
+      </div>
+      <div id="pm-body"></div>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    (function () {
+      const CASE_STUDIES = {
+        mytaskhelper: {
+          badge: 'UTeM FTMK Workshop 1 · Matric B032510601',
+          title: 'MyTaskHelper — Academic Deadline & Priority Engine',
+          html: `
+            <p style="color:var(--text-secondary);margin-bottom:16px;">
+              Built for BITS students at FTMK UTeM (Supervised by <strong>Dr. Noraniza binti Md Jani</strong>, evaluated by <strong>Ts. Dr. Nor Aiza binti Moketar</strong>) to prevent missed deadlines across overlapping labs, quizzes, and projects.
+            </p>
+            <div class="grid grid-2" style="margin-bottom:16px;">
+              <div class="card" style="padding:16px;">
+                <h4 style="margin-bottom:8px;">3 Core System Modules</h4>
+                <ul class="clean-list">
+                  <li><strong>User Management:</strong> Matric regex check (<code>B</code> + 9 digits) &amp; 64-char SHA-256 hashing via Windows CryptoAPI.</li>
+                  <li><strong>Assignment Manager:</strong> <code>_getch()</code> arrow-key menus, <code>std::vector</code> batch inserts, <code>&lt;chrono&gt;</code> 24h countdown.</li>
+                  <li><strong>Due Date Reminder:</strong> <code>ORDER BY dueDate ASC LIMIT 7</code> priority view &amp; <code>.ics</code> iCalendar export.</li>
+                </ul>
+              </div>
+              <div class="card" style="padding:16px;">
+                <h4 style="margin-bottom:8px;">Database &amp; Security Rules</h4>
+                <ul class="clean-list">
+                  <li><strong>ERD Entities:</strong> <code>STUDENT</code>, <code>SUBJECT</code>, <code>ASSIGNMENT</code> linked by foreign keys.</li>
+                  <li><strong>Isolation:</strong> Strict per-student query scoping (<code>WHERE matricNo = loggedInMatric</code>).</li>
+                  <li><strong>Defensive I/O:</strong> <code>cin.clear()</code> &amp; stream buffer flush blocks non-numeric crashes.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="terminal-mock">
+              <div class="term-dots"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span></div>
+<pre style="margin:0;white-space:pre-wrap;">=========================================================================
+                     MY PRIORITY WORK LIST (TOP 7 URGENT)
+=========================================================================
+ID | Subj Code | Subject Name                 | Type         | Time Left
+26 | BLLW1142  | ENGLISH FOR ACADEMIC PURPOSE | Quiz         | 3 Days, 12 Hrs
+25 | BLLW1142  | ENGLISH FOR ACADEMIC PURPOSE | Test         | 4 Days, 8 Hrs
+23 | BITI1223  | CALCULUS &amp; NUMERICAL METHODS | Midterm Test | 4 Days, 15 Hrs
+[System]: Calendar file (.ics) generated &amp; synced to local storage.</pre>
+            </div>`
+        },
+        gpi: {
+          badge: 'PSMZA Diploma Final Year Project · Session I 2024/2025',
+          title: 'Geng Plastik Ija (GPI) Management System',
+          html: `
+            <p style="color:var(--text-secondary);margin-bottom:16px;">
+              Developed for environmental NGO <strong>Geng Plastik Ija (Terengganu)</strong> by Nik Arsyad (<code>13DDT22F1148</code>), Muhammad Khairil Aminuddin, and Hakimi under <strong>Puan Nor Azlina binti Ibrahim</strong> using the <strong>Spiral Model</strong>.
+            </p>
+            <div class="grid grid-3" style="margin-bottom:16px;">
+              <div class="card" style="padding:14px;">
+                <span class="tag tag-cyan">Admin Portal</span>
+                <p style="font-size:0.84rem;color:var(--text-secondary);margin-top:8px;">Manage Ahli &amp; Staff accounts, register new staff, and view monthly kg &amp; participant bar graphs.</p>
+              </div>
+              <div class="card" style="padding:14px;">
+                <span class="tag tag-emerald">Staff Portal</span>
+                <p style="font-size:0.84rem;color:var(--text-secondary);margin-top:8px;">Create programs, verify attendance photo uploads (Approve/Reject), update plastic/glass/paper reports.</p>
+              </div>
+              <div class="card" style="padding:14px;">
+                <span class="tag tag-amber">Member (Ahli) Portal</span>
+                <p style="font-size:0.84rem;color:var(--text-secondary);margin-top:8px;">Browse upcoming beach cleanups, submit attendance proof, and download verified digital certificates.</p>
+              </div>
+            </div>
+            <div class="card" style="padding:16px;">
+              <h4 style="margin-bottom:8px;">Verification &amp; Testing Results</h4>
+              <p style="font-size:0.88rem;color:var(--text-secondary);">
+                Executed <strong>8 Unit Tests</strong> (Home, Login, Navbar, Program, Attendance, Certificate, Report, Logout) and <strong>7 Integration Tests</strong> — <strong>100% PASS</strong> across all role workflows on PHP 8.1.2 + XAMPP + MySQL.
+              </p>
+            </div>`
+        },
+        pentest: {
+          badge: 'NetbyteSEC Sdn. Bhd. · Industrial Training Security Reports',
+          title: 'OWASP WackoPicko Pentest &amp; CTF SQL Injection Writeups',
+          html: `
+            <p style="color:var(--text-secondary);margin-bottom:16px;">
+              Conducted full black-box &amp; grey-box vulnerability assessments inside isolated vSphere &amp; VMware Workstation labs (Kali Linux, Metasploitable 2/3, OWASP BWA) with Burp Suite interception.
+            </p>
+            <div class="card" style="padding:16px;margin-bottom:16px;">
+              <h4 style="margin-bottom:10px;">Documented Vulnerabilities &amp; Mitigations</h4>
+              <ul class="clean-list">
+                <li><strong>Nmap Reconnaissance:</strong> Enumerated open ports (<code>22/ssh</code>, <code>80/http</code>, <code>139/445</code>, <code>443/https</code>, <code>8080/http-proxy</code>) on <code>192.168.8.32</code>.</li>
+                <li><strong>XSS (Reflected, Stored &amp; Multi-Step):</strong> Exploited search &amp; guestbook inputs; recommended CSP headers &amp; output encoding.</li>
+                <li><strong>SQL Injection (Stored &amp; Reflected):</strong> Bypassed login &amp; registration queries; documented parameterized prepared statements.</li>
+                <li><strong>Business Logic Flaw &amp; IDOR:</strong> Stacked coupon <code>SUPERYOU21</code> repeatedly to lower cart total; escalated <code>userid=4</code> to <code>userid=9</code> to access private photos.</li>
+                <li><strong>CTF SQLi Levels 1–5:</strong> Extracted all 5 flags including WAF bypass payloads (<code>UnIoN SeLeCt</code>, <code>uniunionon selselectect</code>, <code>'UNION/**/SELECT/**/</code>).</li>
+              </ul>
+            </div>`
+        },
+        laravel: {
+          badge: 'NetbyteSEC Sdn. Bhd. · Full-Stack Web Engineering',
+          title: 'Laravel Jetstream Inertia Zoom &amp; Payment Portal',
+          html: `
+            <p style="color:var(--text-secondary);margin-bottom:16px;">
+              Designed and built a modern containerized web portal inside Docker (Ubuntu + Nginx) combining Laravel backend architecture with Vue.js &amp; PrimeVue frontend components.
+            </p>
+            <ul class="clean-list">
+              <li>Designed relational Entity-Relationship Diagram (ERD) linking <code>User</code> and <code>Zoom</code> tables with strict data types and phone number capture.</li>
+              <li>Implemented <code>ZoomController</code>, <code>UserController</code>, <code>StoreZoomRequest</code>, <code>UpdateZoomRequest</code>, and authorization via <code>ZoomPolicy</code>.</li>
+              <li>Configured <code>DatabaseSeeder</code>, <code>UserSeeder</code>, and Model Factories for repeatable test seeding.</li>
+              <li>Integrated PrimeVue auto-imports, Tailwind CSS styling, and Inertia.js SPA CRUD flows (index, create, edit, delete).</li>
+            </ul>`
+        },
+        employee: {
+          badge: 'Full-Stack Web Development',
+          title: 'Employee Management CRUD Web System',
+          html: `
+            <p style="color:var(--text-secondary);margin-bottom:14px;">
+              Designed and deployed a full-stack web application enabling HR/admin staff to manage employee records efficiently.
+            </p>
+            <ul class="clean-list">
+              <li>Implemented complete <strong>CRUD</strong> (Create, Read, Update, Delete) operations backed by a relational MySQL database.</li>
+              <li>Built responsive server-rendered forms and tabular directories using PHP, HTML5, and CSS3.</li>
+            </ul>`
+        },
+        restaurant: {
+          badge: 'Desktop Application Development',
+          title: 'Restaurant Ordering &amp; Automated Billing System',
+          html: `
+            <p style="color:var(--text-secondary);margin-bottom:14px;">
+              Desktop point-of-sale and order calculation utility developed using Python in Microsoft Visual Studio.
+            </p>
+            <ul class="clean-list">
+              <li>Automates menu item selection, quantity aggregation, and itemized bill calculation to eliminate manual arithmetic errors.</li>
+              <li>Structured modular calculation routines for quick order updates and clear receipt output.</li>
+            </ul>`
+        },
+        media: {
+          badge: 'Pixel Craft &amp; Creative Digital Design',
+          title: 'Custom PC Engineering, Live Demos &amp; Photoshop Media',
+          html: `
+            <p style="color:var(--text-secondary);margin-bottom:14px;">
+              Combining technical hardware mastery with visual communication and digital marketing design.
+            </p>
+            <ul class="clean-list">
+              <li><strong>Custom PC Assembly:</strong> Precision hardware installation, component benchmarking, troubleshooting, and thermal airflow optimization at Pixel Craft.</li>
+              <li><strong>Live Sales Demonstrations:</strong> Co-hosted interactive live streams explaining GPU/CPU benchmarks and answering buyer technical questions live.</li>
+              <li><strong>Graphic Design:</strong> Crafted digital artwork, promotional assets, and social media visual campaigns in Adobe Photoshop.</li>
+            </ul>`
+        }
+      };
+
+      const modal = document.getElementById('project-modal');
+      const pmBadge = document.getElementById('pm-badge');
+      const pmTitle = document.getElementById('pm-title');
+      const pmBody = document.getElementById('pm-body');
+
+      document.querySelectorAll('[data-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = CASE_STUDIES[btn.getAttribute('data-modal')];
+          if (!item) return;
+          pmBadge.textContent = item.badge;
+          pmTitle.textContent = item.title;
+          pmBody.innerHTML = item.html;
+          modal.classList.add('open');
+        });
+      });
+
+      document.getElementById('pm-close').addEventListener('click', () => modal.classList.remove('open'));
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.remove('open');
+      });
+
+      // Category Filter + Live Search
+      let activeCat = 'all';
+      const searchInput = document.getElementById('project-search');
+      const cards = Array.from(document.querySelectorAll('#projects-grid .project-card'));
+      const emptyMsg = document.getElementById('empty-projects-msg');
+
+      function filterProjects() {
+        const q = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+        cards.forEach(card => {
+          const cats = card.getAttribute('data-cat');
+          const keys = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+          const catMatch = activeCat === 'all' || cats.includes(activeCat);
+          const qMatch = !q || keys.includes(q);
+          const show = catMatch && qMatch;
+          card.style.display = show ? 'flex' : 'none';
+          if (show) visibleCount++;
+        });
+        emptyMsg.style.display = visibleCount === 0 ? 'block' : 'none';
+      }
+
+      document.querySelectorAll('#project-filters .pill-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('#project-filters .pill-tab').forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          activeCat = tab.getAttribute('data-cat');
+          filterProjects();
+        });
+      });
+
+      searchInput.addEventListener('input', filterProjects);
+    })();
+  </script>
+</body>
+</html>
