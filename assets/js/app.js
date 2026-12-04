@@ -11,8 +11,7 @@
     { id: 'experience', num: '03', title: 'Experience', href: 'experience.html' },
     { id: 'projects', num: '04', title: 'Projects', href: 'projects.html' },
     { id: 'qualities', num: '05', title: 'Qualities', href: 'qualities.html' },
-    { id: 'hci', num: '06', title: 'HCI Lab', href: 'hci-design.html' },
-    { id: 'contact', num: '07', title: 'Contact', href: 'contact.html' }
+    { id: 'contact', num: '06', title: 'Contact', href: 'contact.html' }
   ];
 
   // Determine current page id from body[data-page]
@@ -180,7 +179,7 @@
           <div class="footer-links">
             <a href="mailto:nik.arsyad04@gmail.com">nik.arsyad04@gmail.com</a>
             <a href="https://www.linkedin.com/in/nikarsyad04/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="hci-design.html">HCI Architecture</a>
+            <a href="projects.html">Projects</a>
             <a href="contact.html">Contact</a>
           </div>
         </div>
@@ -236,7 +235,7 @@
         <button type="button" class="cli-chip" data-cmd="projects">projects</button>
         <button type="button" class="cli-chip" data-cmd="skills">skills</button>
         <button type="button" class="cli-chip" data-cmd="theme">theme</button>
-        <button type="button" class="cli-chip" data-cmd="goto hci">goto hci</button>
+        <button type="button" class="cli-chip" data-cmd="goto projects">goto projects</button>
       </div>
       <form class="cli-input-row" id="cli-form">
         <span style="color:#10b981;font-family:var(--font-mono);font-weight:700;">$</span>
@@ -285,14 +284,14 @@
         • <span style="color:#22d3ee;">academics</span> — View UTeM &amp; PSMZA CGPA summary<br>
         • <span style="color:#22d3ee;">projects</span> — List major systems &amp; security reports<br>
         • <span style="color:#22d3ee;">skills</span> — List technical stacks &amp; languages<br>
-        • <span style="color:#22d3ee;">goto &lt;page&gt;</span> — Navigate (home, academics, experience, projects, qualities, hci, contact)<br>
+        • <span style="color:#22d3ee;">goto &lt;page&gt;</span> — Navigate (home, academics, experience, projects, qualities, contact)<br>
         • <span style="color:#22d3ee;">theme</span> — Toggle Dark / Light theme<br>
         • <span style="color:#22d3ee;">clear</span> — Clear terminal output
       </div>`);
     } else if (cmd === 'whoami') {
       printCli(`<span style="color:#cbd5e1;">Nik Arsyad bin Abdul Ghani | Matric: B032510601 | BITS @ FTMK UTeM | Seremban, Negeri Sembilan | nik.arsyad04@gmail.com</span>`);
     } else if (cmd === 'academics') {
-      printCli(`<span style="color:#cbd5e1;">[2025–Present] UTeM — Bachelor of CS (Software Development) (Hons) · CGPA 3.70 (Sem 1)<br>[2022–2024] PSMZA — Diploma in Digital Technology (DDT) · CGPA 3.57</span>`);
+      printCli(`<span style="color:#cbd5e1;">[2025–Present] UTeM — Bachelor of CS (Software Development) (Hons) · CGPA 3.59 (Sem 2)<br>[2022–2024] PSMZA — Diploma in Digital Technology (DDT) · CGPA 3.57</span>`);
     } else if (cmd === 'projects') {
       printCli(`<span style="color:#cbd5e1;">1. MyTaskHelper (C++ / MySQL / .ics — UTeM Workshop 1)<br>2. Geng Plastik Ija (GPI) Management System (PHP 8.1 / MySQL — PSMZA FYP)<br>3. OWASP WackoPicko Pentest &amp; CTF SQLi Writeups (NetbyteSEC)<br>4. Laravel Jetstream Inertia Zoom Portal (Docker / Vue.js / PrimeVue)</span>`);
     } else if (cmd === 'skills') {
@@ -311,7 +310,7 @@
         printCli(`<span style="color:#22d3ee;">Navigating to ${match.title} (${match.href})...</span>`);
         setTimeout(() => { window.location.href = match.href; }, 350);
       } else {
-        printCli(`<span style="color:#f43f5e;">Unknown page "${target}". Try: home, academics, experience, projects, qualities, hci, contact.</span>`);
+        printCli(`<span style="color:#f43f5e;">Unknown page "${target}". Try: home, academics, experience, projects, qualities, contact.</span>`);
       }
     } else {
       printCli(`<span style="color:#f43f5e;">Command not found: "${cmd}". Type "help" for available commands.</span>`);
