@@ -22,7 +22,7 @@
   // ------------------------------------------------------------------------
   // 1. Theme Initialization (User Control & Freedom)
   // ------------------------------------------------------------------------
-  const savedTheme = localStorage.getItem('nik-portfolio-theme') || 'dark';
+  const savedTheme = localStorage.getItem('nik-portfolio-theme') || 'light';
   document.documentElement.setAttribute('data-theme', savedTheme);
 
   function applyTheme(theme) {
@@ -133,12 +133,12 @@
       <div class="page-context-bar">
         <div class="container context-inner">
           <div class="breadcrumbs" aria-label="Breadcrumb">
-            <a href="index.html">~/portfolio</a>
+            <a href="index.html">Portfolio</a>
             <span>/</span>
-            <span class="current">${currentPage.title.toLowerCase()}</span>
+            <span class="current">${currentPage.title}</span>
           </div>
           <div class="page-pill-indicator">
-            <span>Page ${currentPageIndex + 1} of ${PAGES.length}</span>
+            <span>${currentPageIndex + 1} / ${PAGES.length}</span>
             <div class="page-dots">${dotsHtml}</div>
           </div>
         </div>
@@ -221,12 +221,12 @@
   cliBackdrop.innerHTML = `
     <div class="modal-dialog cli-dialog">
       <div class="cli-header">
-        <span>nikarsyad@utem-ftmk:~/${currentPage.id} — Interactive CLI</span>
-        <button type="button" class="icon-btn" id="close-cli-btn" style="height:28px;padding:0 8px;background:#1e293b;color:#f8fafc;border-color:rgba(148,163,184,0.3);">ESC</button>
+        <span>nikarsyad@utem-ftmk:~/${currentPage.id} — Quick Console</span>
+        <button type="button" class="icon-btn" id="close-cli-btn" style="height:28px;padding:0 8px;background:#322a26;color:#f5ebe0;border-color:rgba(214,204,194,0.3);">ESC</button>
       </div>
       <div class="cli-body" id="cli-output">
-        <div style="color:#22d3ee;">Welcome to Nik Arsyad's Interactive Portfolio Shell (v1.0).</div>
-        <div style="color:#94a3b8;">Demonstrating HCI <strong>Command Language</strong> interaction style. Type <span style="color:#10b981;">help</span> or click a quick command below.</div>
+        <div style="color:#d5bdaf;">Nik Arsyad's Portfolio Console</div>
+        <div style="color:#b8aba1;">Type <span style="color:#a3b18a;">help</span> or pick a shortcut below.</div>
       </div>
       <div class="cli-quick-cmds">
         <button type="button" class="cli-chip" data-cmd="help">help</button>
@@ -238,7 +238,7 @@
         <button type="button" class="cli-chip" data-cmd="goto projects">goto projects</button>
       </div>
       <form class="cli-input-row" id="cli-form">
-        <span style="color:#10b981;font-family:var(--font-mono);font-weight:700;">$</span>
+        <span style="color:#a3b18a;font-family:var(--font-mono);font-weight:700;">$</span>
         <input type="text" id="cli-input" placeholder="Type command (e.g., whoami, goto projects, help)..." autocomplete="off" />
       </form>
     </div>
@@ -275,45 +275,45 @@
   function runCliCommand(raw) {
     const cmd = raw.trim().toLowerCase();
     if (!cmd) return;
-    printCli(`<span style="color:#10b981;">$</span> <span style="color:#f8fafc;">${raw}</span>`);
+    printCli(`<span style="color:#a3b18a;">$</span> <span style="color:#f5ebe0;">${raw}</span>`);
 
     if (cmd === 'help') {
-      printCli(`<div style="color:#cbd5e1;line-height:1.6;">
+      printCli(`<div style="color:#e3d5ca;line-height:1.6;">
         Available commands:<br>
-        • <span style="color:#22d3ee;">whoami</span> — Display personal &amp; academic profile<br>
-        • <span style="color:#22d3ee;">academics</span> — View UTeM &amp; PSMZA CGPA summary<br>
-        • <span style="color:#22d3ee;">projects</span> — List major systems &amp; security reports<br>
-        • <span style="color:#22d3ee;">skills</span> — List technical stacks &amp; languages<br>
-        • <span style="color:#22d3ee;">goto &lt;page&gt;</span> — Navigate (home, academics, experience, projects, qualities, contact)<br>
-        • <span style="color:#22d3ee;">theme</span> — Toggle Dark / Light theme<br>
-        • <span style="color:#22d3ee;">clear</span> — Clear terminal output
+        • <span style="color:#d5bdaf;">whoami</span> — Display personal &amp; academic profile<br>
+        • <span style="color:#d5bdaf;">academics</span> — View UTeM &amp; PSMZA CGPA summary<br>
+        • <span style="color:#d5bdaf;">projects</span> — List major systems &amp; security reports<br>
+        • <span style="color:#d5bdaf;">skills</span> — List technical stacks &amp; languages<br>
+        • <span style="color:#d5bdaf;">goto &lt;page&gt;</span> — Navigate (home, academics, experience, projects, qualities, contact)<br>
+        • <span style="color:#d5bdaf;">theme</span> — Toggle Dark / Light theme<br>
+        • <span style="color:#d5bdaf;">clear</span> — Clear terminal output
       </div>`);
     } else if (cmd === 'whoami') {
-      printCli(`<span style="color:#cbd5e1;">Nik Arsyad bin Abdul Ghani | Matric: B032510601 | BITS @ FTMK UTeM | Seremban, Negeri Sembilan | nik.arsyad04@gmail.com</span>`);
+      printCli(`<span style="color:#e3d5ca;">Nik Arsyad bin Abdul Ghani | Matric: B032510601 | BITS @ FTMK UTeM | Seremban, Negeri Sembilan | nik.arsyad04@gmail.com</span>`);
     } else if (cmd === 'academics') {
-      printCli(`<span style="color:#cbd5e1;">[2025–Present] UTeM — Bachelor of CS (Software Development) (Hons) · CGPA 3.59 (Sem 2)<br>[2022–2024] PSMZA — Diploma in Digital Technology (DDT) · CGPA 3.57</span>`);
+      printCli(`<span style="color:#e3d5ca;">[2025–Present] UTeM — Bachelor of CS (Software Development) (Hons) · CGPA 3.59 (Sem 2)<br>[2022–2024] PSMZA — Diploma in Digital Technology (DDT) · CGPA 3.57</span>`);
     } else if (cmd === 'projects') {
-      printCli(`<span style="color:#cbd5e1;">1. MyTaskHelper (C++ / MySQL / .ics — UTeM Workshop 1)<br>2. Geng Plastik Ija (GPI) Management System (PHP 8.1 / MySQL — PSMZA FYP)<br>3. OWASP WackoPicko Pentest &amp; CTF SQLi Writeups (NetbyteSEC)<br>4. Laravel Jetstream Inertia Zoom Portal (Docker / Vue.js / PrimeVue)</span>`);
+      printCli(`<span style="color:#e3d5ca;">1. MyTaskHelper (C++ / MySQL / .ics — UTeM Workshop 1)<br>2. Geng Plastik Ija (GPI) Management System (PHP 8.1 / MySQL — PSMZA FYP)<br>3. OWASP WackoPicko Pentest &amp; CTF SQLi Writeups (NetbyteSEC)<br>4. Laravel Jetstream Inertia Zoom Portal (Docker / Vue.js / PrimeVue)</span>`);
     } else if (cmd === 'skills') {
-      printCli(`<span style="color:#cbd5e1;">Code: C++, PHP, Laravel, Vue.js, SQL, HTML/CSS, Tailwind<br>Cyber: Nmap, Burp Suite, OWASP, Kali Linux, LFI/XSS/SQLi<br>Systems: Docker, VMware, vSphere, Custom PC Hardware &amp; Thermal Tuning</span>`);
+      printCli(`<span style="color:#e3d5ca;">Code: C++, PHP, Laravel, Vue.js, SQL, HTML/CSS, Tailwind<br>Cyber: Nmap, Burp Suite, OWASP, Kali Linux, LFI/XSS/SQLi<br>Systems: Docker, VMware, vSphere, Custom PC Hardware &amp; Thermal Tuning</span>`);
     } else if (cmd === 'theme') {
       const curr = document.documentElement.getAttribute('data-theme');
       const next = curr === 'dark' ? 'light' : 'dark';
       applyTheme(next);
-      printCli(`<span style="color:#10b981;">Theme switched to ${next} mode.</span>`);
+      printCli(`<span style="color:#a3b18a;">Theme switched to ${next} mode.</span>`);
     } else if (cmd === 'clear') {
       cliOutput.innerHTML = '';
     } else if (cmd.startsWith('goto ')) {
       const target = cmd.replace('goto ', '').trim();
       const match = PAGES.find(p => p.id === target || p.title.toLowerCase().includes(target));
       if (match) {
-        printCli(`<span style="color:#22d3ee;">Navigating to ${match.title} (${match.href})...</span>`);
+        printCli(`<span style="color:#d5bdaf;">Navigating to ${match.title} (${match.href})...</span>`);
         setTimeout(() => { window.location.href = match.href; }, 350);
       } else {
-        printCli(`<span style="color:#f43f5e;">Unknown page "${target}". Try: home, academics, experience, projects, qualities, contact.</span>`);
+        printCli(`<span style="color:#cf938b;">Unknown page "${target}". Try: home, academics, experience, projects, qualities, contact.</span>`);
       }
     } else {
-      printCli(`<span style="color:#f43f5e;">Command not found: "${cmd}". Type "help" for available commands.</span>`);
+      printCli(`<span style="color:#cf938b;">Command not found: "${cmd}". Type "help" for available commands.</span>`);
     }
   }
 
