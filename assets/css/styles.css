@@ -755,6 +755,7 @@ h1, h2, h3, h4 {
   border-radius: var(--radius-sm);
   font-size: 0.85rem;
   font-weight: 600;
+  text-align: left;
   cursor: pointer;
   transition: all var(--transition-fast);
 }
@@ -1241,6 +1242,20 @@ h1, h2, h3, h4 {
   .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
   .kbd-hint { display: none; }
+  .pill-tabs {
+    display: flex;
+    width: 100%;
+  }
+  .pill-tab {
+    text-align: left;
+  }
+  #intern-phase-tabs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #intern-phase-tabs .pill-tab {
+    width: 100%;
+  }
 }
 
 /* Print optimization for PDF export */
