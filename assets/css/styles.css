@@ -160,7 +160,7 @@ button, input, textarea, select {
   width: 100%;
   max-width: var(--container-max);
   margin: 0 auto;
-  padding: 0 clamp(16px, 2.4vw, 72px);
+  padding-inline: clamp(16px, 2.4vw, 72px);
 }
 
 /* Skip Link for Accessibility (HCI Universal Design) */
@@ -402,7 +402,7 @@ button, input, textarea, select {
    ========================================================================== */
 main {
   flex: 1;
-  padding: clamp(28px, 3vw, 56px) 0 clamp(48px, 5vw, 88px);
+  padding-block: clamp(28px, 3vw, 56px) clamp(52px, 5vw, 88px);
 }
 
 h1, h2, h3, h4 {
@@ -790,6 +790,50 @@ h1, h2, h3, h4 {
   background: linear-gradient(to bottom, var(--accent-primary), var(--accent-secondary), transparent);
 }
 
+.academics-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: clamp(18px, 1.8vw, 28px);
+  padding-left: 30px;
+}
+
+.academics-grid::before {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 28px;
+  bottom: 28px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--accent-primary), var(--accent-secondary), transparent);
+}
+
+.academics-grid > .card svg {
+  margin-block: auto;
+}
+
+.equal-cards-grid {
+  grid-auto-rows: 1fr;
+}
+
+.qualities-side-stack {
+  height: 100%;
+  grid-template-rows: 1fr 1fr;
+}
+
+.equal-cards-grid > .card,
+.qualities-side-stack > .card,
+.academics-grid > .card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card > .tag {
+  align-self: flex-start;
+}
+
 .timeline-item {
   position: relative;
 }
@@ -1073,7 +1117,7 @@ h1, h2, h3, h4 {
    NEXT / PREV PAGE PAGER & FOOTER
    ========================================================================== */
 .page-pager {
-  margin-top: 56px;
+  margin-top: clamp(42px, 4.2vw, 64px);
   padding-top: 28px;
   border-top: 1px solid var(--border-subtle);
   display: flex;
@@ -1219,6 +1263,18 @@ h1, h2, h3, h4 {
    ========================================================================== */
 @media (max-width: 1020px) {
   .hero-grid { grid-template-columns: 1fr; }
+  .academics-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+    padding-left: 0;
+  }
+  .academics-grid::before,
+  .academics-grid .timeline-dot {
+    display: none;
+  }
+  .qualities-side-stack {
+    grid-template-rows: auto;
+  }
   .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nav-links {
@@ -1241,6 +1297,7 @@ h1, h2, h3, h4 {
 @media (max-width: 680px) {
   .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .equal-cards-grid { grid-auto-rows: auto; }
   .kbd-hint { display: none; }
   .pill-tabs {
     display: flex;
